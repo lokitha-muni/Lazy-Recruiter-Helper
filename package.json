@@ -1,0 +1,17 @@
+{
+  "name": "lazy-recruiter-helper",
+  "version": "1.0.0",
+  "description": "AI-powered resume and job description matching tool",
+  "scripts": {
+    "start": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "backend": "cd backend && npm start",
+    "frontend": "cd frontend && npm run dev",
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install"
+  },
+  "keywords": ["recruiter", "resume", "ai", "matching"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,44 @@
+John Smith
+Senior Software Engineer
+
+Email: john.smith@email.com
+Phone: (555) 123-4567
+
+PROFESSIONAL SUMMARY
+Experienced software engineer with 7 years of experience in full-stack web development. 
+Specialized in building scalable applications using modern JavaScript frameworks and cloud technologies.
+
+TECHNICAL SKILLS
+- Languages: JavaScript, TypeScript, Python, Java
+- Frontend: React, Vue.js, HTML, CSS, Angular
+- Backend: Node.js, Express, REST API, GraphQL
+- Databases: MongoDB, PostgreSQL, MySQL
+- Cloud: AWS, Docker, Kubernetes
+- Tools: Git, Agile, Scrum, CI/CD
+
+WORK EXPERIENCE
+
+Senior Software Engineer | Tech Solutions Inc. | 2020 - Present
+- Led development of microservices architecture serving 1M+ users
+- Implemented CI/CD pipelines reducing deployment time by 60%
+- Mentored junior developers and conducted code reviews
+- Technologies: React, Node.js, AWS, Docker, MongoDB
+
+Software Engineer | Digital Innovations | 2017 - 2020
+- Built responsive web applications using React and Vue.js
+- Developed RESTful APIs with Node.js and Express
+- Collaborated with cross-functional teams in Agile environment
+- Technologies: JavaScript, React, Node.js, PostgreSQL
+
+EDUCATION
+Bachelor of Science in Computer Science
+State University | 2013 - 2017
+
+CERTIFICATIONS
+- AWS Certified Solutions Architect
+- Certified Scrum Master
+
+ACHIEVEMENTS
+- Reduced application load time by 40% through optimization
+- Led team of 5 developers on successful product launch
+- Contributed to open-source projects with 500+ GitHub stars

@@ -1,0 +1,40 @@
+Senior Full Stack Developer
+
+We are seeking an experienced Senior Full Stack Developer to join our growing engineering team. 
+The ideal candidate will have strong expertise in modern web technologies and cloud infrastructure.
+
+REQUIRED SKILLS:
+- 5+ years of professional software development experience
+- Expert knowledge of JavaScript/TypeScript
+- Strong experience with React and Node.js
+- Experience with RESTful API design and development
+- Proficiency with SQL and NoSQL databases (PostgreSQL, MongoDB)
+- Experience with AWS cloud services
+- Knowledge of Docker and containerization
+- Git version control
+- Agile/Scrum methodology experience
+
+PREFERRED SKILLS:
+- Experience with Kubernetes
+- GraphQL API development
+- CI/CD pipeline implementation
+- Microservices architecture
+- Leadership and mentoring experience
+- AWS certifications
+
+RESPONSIBILITIES:
+- Design and develop scalable web applications
+- Build and maintain RESTful APIs
+- Collaborate with cross-functional teams
+- Mentor junior developers
+- Participate in code reviews
+- Implement best practices and coding standards
+- Deploy and maintain applications on AWS
+
+QUALIFICATIONS:
+- Bachelor's degree in Computer Science or related field
+- Strong problem-solving skills
+- Excellent communication abilities
+- Team player with leadership qualities
+
+We offer competitive salary, benefits, and opportunities for professional growth.
